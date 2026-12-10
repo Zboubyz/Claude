@@ -1,0 +1,8 @@
+# Real configuration and secrets never go in the repository
+claude_desktop_config.json
+.mcp.json
+.claude/
+.env
+.env.*
+*.key
+*.pem

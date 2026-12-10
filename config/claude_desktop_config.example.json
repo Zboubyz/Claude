@@ -1,0 +1,15 @@
+{
+  "mcpServers": {
+    "blender": {
+      "command": "REPLACE_WITH_YOUR_BLENDER_MCP_COMMAND",
+      "args": ["REPLACE_WITH_ITS_ARGUMENTS"]
+    },
+    "meshy": {
+      "command": "REPLACE_WITH_YOUR_MESHY_MCP_COMMAND",
+      "args": ["REPLACE_WITH_ITS_ARGUMENTS"],
+      "env": {
+        "MESHY_API_KEY": "REPLACE_WITH_YOUR_KEY_AND_NEVER_COMMIT_IT"
+      }
+    }
+  }
+}
